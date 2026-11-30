@@ -1,16 +1,94 @@
-## Hi there 👋
+<!-- ~~~~ POEM ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+<p align="center">
+[[ Hoa đâu rơi giữa dòng, để nước cuốn đi,<br>
+Bốn phương trời rộng, biết đâu mà tìm? ]] <br>
+</p>
 
-<!--
-**hg-xnb/hg-xnb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- ~~~~ QUICK INTRO ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 
-Here are some ideas to get you started:
+<h2 align="left">Hi, I'm <b>Nguyễn Thanh Phú </b> <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+>  aka *Hoàng Xuân Bách* (nickname). 
+
+<!-- ~~~~ SECT/ABOUT ME ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<h3 align="left"> # ABOUT ME </h3>
+I'm passionate about low-level programming.
+
+<!-- ~~~~ SECT/PROJECTS ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<h3 align="left"> # PROJECTS </h3>
+
+[Here](./PROJECTS.md) are some topics I’ve poured my heart into. <i>(Click to see details.)</i>
+
+Followed by the projects I'm excited to showcase:
+
+<table border="1" width="100%">
+<tr>
+    <th align="center">Title</th>
+    <th align="center">Category</th>
+    <th align="center">Description</th>
+    <th align="center">Click here</th>
+</tr>
+<tr>
+    <th align="center">VoidLinux-Clipboard</th>
+    <td>Application</td>
+    <td>Clipboard manager daemon (service) compatible for Ro-Fi.</td>
+    <td><a href="https://github.com/ngxx-fus/xClipboardCapture">Click here</a></td>
+</tr>
+<tr>
+    <th align="center">NeoVim Config</th>
+    <td>Config</td>
+    <td>Personal neovim config</td>
+    <td><a href="https://github.com/ngxx-fus/neovim-conf">Click here</a></td>
+</tr>
+<tr>
+    <th align="center">BSPWM</th>
+    <td>Window manager</td>
+    <td>BSPWM on VoidLinux (and Ubuntu)</td>
+    <td><a href="https://github.com/ngxx-fus/BSPWM">Click here</a></td>
+</tr>
+<tr>
+    <th align="center">Zonal-ECU</th>
+    <td>Middleware</td>
+    <td>Implementation of ZonalECU on ESP32</td>
+    <td><a href="https://github.com/ngxx-fus/ZonalArchECU_W_SomeIP">Click here</a></td>
+</tr>
+</table>
+
+<!-- ~~~~ SECT/HOW TO REACH ME ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<h3 align="left"> # HOW TO REACH ME</h3>
+
+|##########|#########|##################|
+| :--: | :--  |  :----  |
+| <img src=".imgs/camtucau.jpg" width="100" > | Phone<br>Linkedin<Br>Email| [0845939722](https://zaloapp.com/qr/p/p7i50akv346q)<br>[Nguyen Thanh Phu](https://www.linkedin.com/in/phu-nguyen-thanh-438966261/)<br>[msnp@outlook.com.vn](mailto:msnp@outlook.com.vn) |
+
+<details>
+<!-- GH RAW: https://raw.githubusercontent.com/ngxx-fus/ngxx-fus/refs/heads/master/ -->
+<summary>
+Are you a Human Resource department employee?  (Click to see details.)
+ </i> </summary>
+
+[Here](https://raw.githubusercontent.com/ngxx-fus/ngxx-fus/refs/heads/master/.assets/LATEST-RESUME-NGUYEN-THANH-PHU-ENG.pdf) is my CV ;>
+
+</details>
+
+<!-- ~~~~ SECT/VISITED PLACES ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+<h3 align="left"> # VISITED PLACES / MEMORIES </h3>
+
+|||
+|--:|--:|
+|<img  src=.imgs/IMG_4270.JPG> | <img  src=.imgs/IMG_4258.JPG>|
+| | *Linh Quy Phap An Pagoda, B'Lao, Bao loc* |
+|<img  src=.imgs/IMG_9005.JPG> | <img  src=.imgs/IMG_9008.JPG>|
+| | *The fireworks shows at Dragon House Wharf, HCMC* |
+<br>
+<br>
+
+<!-- ~~~~ SECT/WATERMARK ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+---
+
+<img align="right" src=".imgs/NguyenPhuHandWritingCropped.png" height="20px">
